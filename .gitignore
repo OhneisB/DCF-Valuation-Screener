@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dcf-valuation-screener: local data caches and generated reports
+.dcf_cache/
+data_cache/
+reports/

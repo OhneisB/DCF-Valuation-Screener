@@ -1,0 +1,1689 @@
+{
+  "data_source": "demo",
+  "universe": "demo",
+  "start": "2022-06-01",
+  "end": "2026-06-01",
+  "top_n": 20,
+  "holding_months": 6,
+  "strategy": {
+    "total_return": 0.7123470235268374,
+    "cagr": 0.14392603878875954,
+    "max_drawdown": -0.040751347151051776,
+    "sharpe": 1.9212710930992243,
+    "volatility": 0.04755519915977294
+  },
+  "benchmark": {
+    "total_return": 0.48374872973605676,
+    "cagr": 0.10367216604060725,
+    "max_drawdown": -0.2360749385413995,
+    "sharpe": 0.4058529214454459,
+    "volatility": 0.17446196566746394
+  },
+  "hit_rate": 0.48125,
+  "periods": [
+    {
+      "as_of": "2022-06-01",
+      "n_positions": 20,
+      "portfolio_return": 0.0722747182932278,
+      "benchmark_return": 0.27131314499402626,
+      "positions": [
+        {
+          "ticker": "MMM",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 65.39653611102382,
+          "exit_price": 72.20206065009572,
+          "ret": 0.1040655200379137,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.7162969306982996
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 18.717049690008878,
+          "exit_price": 18.975850182590488,
+          "ret": 0.013826991799875232,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.6622533755116419
+        },
+        {
+          "ticker": "TXN",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 39.968478392953024,
+          "exit_price": 48.1241581659919,
+          "ret": 0.20405279612738103,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.6400586201678211
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 67.17117975620275,
+          "exit_price": 69.33478458220209,
+          "ret": 0.03221031451065959,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.5912834534568459
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 27.81096272588221,
+          "exit_price": 32.08152374948289,
+          "ret": 0.15355674903070837,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.5796767449876766
+        },
+        {
+          "ticker": "MSFT",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 60.20366037414791,
+          "exit_price": 60.373363441809126,
+          "ret": 0.0028188164408369243,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.44406624836939523
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 137.0155549899134,
+          "exit_price": 150.21960448727376,
+          "ret": 0.09636898159725282,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.42872936426661024
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 205.9331179156331,
+          "exit_price": 236.1961512602001,
+          "ret": 0.14695564099099978,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.401328275852161
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 194.19390948861636,
+          "exit_price": 192.55249340649027,
+          "ret": -0.008452459124225542,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.31730055987758476
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 109.89555183878309,
+          "exit_price": 119.47077738042974,
+          "ret": 0.08713023758862892,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.31052809856960006
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 213.426902860224,
+          "exit_price": 210.4199065896911,
+          "ret": -0.014089115431254795,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.212537297020714
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 76.29164291352923,
+          "exit_price": 62.67984080682438,
+          "ret": -0.17841799687198756,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.1112275578507671
+        },
+        {
+          "ticker": "DIS",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 178.70540507887276,
+          "exit_price": 178.16924849115097,
+          "ret": -0.0030002259164190193,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.08669506845393915
+        },
+        {
+          "ticker": "MRK",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 112.77200999952345,
+          "exit_price": 131.7358386312742,
+          "ret": 0.1681607752830767,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.06701238114029728
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 153.14965893696694,
+          "exit_price": 154.08865982799983,
+          "ret": 0.006131263350833693,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.04623473290859381
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 252.02746915902168,
+          "exit_price": 263.12753153938144,
+          "ret": 0.04404306569200189,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.017955541394878982
+        },
+        {
+          "ticker": "MCD",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 245.45892264191107,
+          "exit_price": 333.24421365799,
+          "ret": 0.3576374004710552,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": 0.009374829241699856
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 84.35197408158051,
+          "exit_price": 96.03310963785849,
+          "ret": 0.13848087947509846,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": -0.018852187399321485
+        },
+        {
+          "ticker": "JPM",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 212.92243952553562,
+          "exit_price": 215.24370397190265,
+          "ret": 0.01090192490532993,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": -0.10883972069606629
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2022-06-01",
+          "exit_date": "2022-12-01",
+          "entry_price": 3394.7068743830514,
+          "exit_price": 3676.850487944098,
+          "ret": 0.08311280590679071,
+          "benchmark_ret": 0.27131314499402626,
+          "margin_of_safety": -0.12576688192789054
+        }
+      ]
+    },
+    {
+      "as_of": "2022-12-01",
+      "n_positions": 20,
+      "portfolio_return": 0.12992385231414255,
+      "benchmark_return": -0.008071709332492571,
+      "positions": [
+        {
+          "ticker": "MMM",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 72.20206065009572,
+          "exit_price": 81.53963882138446,
+          "ret": 0.12932564648729827,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.6785558002112682
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 18.975850182590488,
+          "exit_price": 21.9448360667047,
+          "ret": 0.15646128397652115,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.6562943613004443
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 69.33478458220209,
+          "exit_price": 90.0965952483882,
+          "ret": 0.2994429245189516,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.5771285098376324
+        },
+        {
+          "ticker": "TXN",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 48.1241581659919,
+          "exit_price": 70.88900528134675,
+          "ret": 0.47304405901155455,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.5553010841576913
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 32.08152374948289,
+          "exit_price": 37.88577303885415,
+          "ret": 0.18092187062856735,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.5110551823079708
+        },
+        {
+          "ticker": "MSFT",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 60.373363441809126,
+          "exit_price": 47.24010721721527,
+          "ret": -0.21753395000515996,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.44134766584145924
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 150.21960448727376,
+          "exit_price": 172.6293457263604,
+          "ret": 0.149179871133166,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.3710494776306066
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 192.55249340649027,
+          "exit_price": 236.16006310717924,
+          "ret": 0.22647107253309207,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.3225100531034767
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 236.1961512602001,
+          "exit_price": 280.50742762550357,
+          "ret": 0.1876037188958637,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.3090374724832611
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 62.67984080682438,
+          "exit_price": 69.98313570228997,
+          "ret": 0.11651744486674631,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.2912668573500684
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 119.47077738042974,
+          "exit_price": 113.80488771509508,
+          "ret": -0.04742489995936683,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.2441378263113415
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 210.4199065896911,
+          "exit_price": 193.0680431777089,
+          "ret": -0.08246303162664892,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.22261086074346015
+        },
+        {
+          "ticker": "DIS",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 178.16924849115097,
+          "exit_price": 153.6025373419591,
+          "ret": -0.1378841262296282,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.08804352848247687
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 154.08865982799983,
+          "exit_price": 144.79447025133328,
+          "ret": -0.060317154987531985,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": 0.03771502627050227
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 263.12753153938144,
+          "exit_price": 246.1111727213733,
+          "ret": -0.06466962509949803,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.02946056552870413
+        },
+        {
+          "ticker": "MRK",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 131.7358386312742,
+          "exit_price": 215.16265111307337,
+          "ret": 0.6332886581859403,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.0953534648334533
+        },
+        {
+          "ticker": "JPM",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 215.24370397190265,
+          "exit_price": 286.3037421470276,
+          "ret": 0.3301375922447467,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.12326006177773041
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 96.03310963785849,
+          "exit_price": 95.01325186730726,
+          "ret": -0.010619855739308237,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.1698084859656075
+        },
+        {
+          "ticker": "JNJ",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 127.15856119423417,
+          "exit_price": 134.4522690749826,
+          "ret": 0.0573591570417924,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.17667498140442928
+        },
+        {
+          "ticker": "NKE",
+          "entry_date": "2022-12-01",
+          "exit_date": "2023-06-01",
+          "entry_price": 330.92705930975245,
+          "exit_price": 423.466307662722,
+          "ret": 0.2796363904057524,
+          "benchmark_ret": -0.008071709332492571,
+          "margin_of_safety": -0.1982255859090396
+        }
+      ]
+    },
+    {
+      "as_of": "2023-06-01",
+      "n_positions": 20,
+      "portfolio_return": 0.051421420915452744,
+      "benchmark_return": 0.11379743496182781,
+      "positions": [
+        {
+          "ticker": "MSFT",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 47.24010721721527,
+          "exit_price": 45.84734146112179,
+          "ret": -0.029482696762083593,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.698584123854272
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 81.53963882138446,
+          "exit_price": 104.07497938756192,
+          "ret": 0.2763728278897819,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.6928408330563951
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 21.9448360667047,
+          "exit_price": 24.8444829752517,
+          "ret": 0.1321334504269287,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.6363364018774872
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 90.0965952483882,
+          "exit_price": 76.11847780339457,
+          "ret": -0.1551459009794679,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.4882489768784426
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 37.88577303885415,
+          "exit_price": 37.92553038996726,
+          "ret": 0.0010494005512924343,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.44813414899302717
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 113.80488771509508,
+          "exit_price": 169.6701729897613,
+          "ret": 0.49088651987006227,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.3881768402438218
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 172.6293457263604,
+          "exit_price": 179.23731694884933,
+          "ret": 0.038278377263639696,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.3599214889137703
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 280.50742762550357,
+          "exit_price": 287.0207174534958,
+          "ret": 0.02321966973611822,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.2884022217079498
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 193.0680431777089,
+          "exit_price": 224.18420779445944,
+          "ret": 0.16116683063965054,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.27557863132078786
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 144.79447025133328,
+          "exit_price": 166.66479985072013,
+          "ret": 0.15104395603937415,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.2735854739977416
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 236.16006310717924,
+          "exit_price": 158.88907627417927,
+          "ret": -0.3271975194126332,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.1931805510701743
+        },
+        {
+          "ticker": "TXN",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 70.88900528134675,
+          "exit_price": 75.80935095608083,
+          "ret": 0.06940915104120937,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.14450557834506905
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 69.98313570228997,
+          "exit_price": 58.01994220057805,
+          "ret": -0.17094394787629474,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.14048437758981325
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 246.1111727213733,
+          "exit_price": 245.21693600920017,
+          "ret": -0.0036334665439407,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.13248485222200257
+        },
+        {
+          "ticker": "DIS",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 153.6025373419591,
+          "exit_price": 159.07768160951227,
+          "ret": 0.035644881668615014,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.13098949648484437
+        },
+        {
+          "ticker": "CAT",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 73.51887647816181,
+          "exit_price": 77.23530098928903,
+          "ret": 0.050550616238417945,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.05765418559699498
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 95.01325186730726,
+          "exit_price": 90.27198447426566,
+          "ret": -0.04990111694801391,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": 0.03604300789809045
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 4396.209291790041,
+          "exit_price": 4224.379590409378,
+          "ret": -0.039085878304646826,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": -0.11850527404999656
+        },
+        {
+          "ticker": "JNJ",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 134.4522690749826,
+          "exit_price": 171.25642621399763,
+          "ret": 0.27373399788805153,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": -0.11968668721823494
+        },
+        {
+          "ticker": "HD",
+          "entry_date": "2023-06-01",
+          "exit_date": "2023-12-01",
+          "entry_price": 218.7760823905623,
+          "exit_price": 240.72572612956483,
+          "ret": 0.10032926588299396,
+          "benchmark_ret": 0.11379743496182781,
+          "margin_of_safety": -0.12957623539970564
+        }
+      ]
+    },
+    {
+      "as_of": "2023-12-01",
+      "n_positions": 20,
+      "portfolio_return": 0.045991966934390636,
+      "benchmark_return": 0.04071222565180399,
+      "positions": [
+        {
+          "ticker": "MSFT",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 45.84734146112179,
+          "exit_price": 55.71455362819894,
+          "ret": 0.21521885135792385,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.7113823545248463
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 104.07497938756192,
+          "exit_price": 114.73588929526662,
+          "ret": 0.1024348980940446,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.5903436643649576
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 24.8444829752517,
+          "exit_price": 23.18187955064218,
+          "ret": -0.06692042761629169,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.5841302456915378
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 76.11847780339457,
+          "exit_price": 73.18625733969269,
+          "ret": -0.03852179586769289,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.5730366404125966
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 158.88907627417927,
+          "exit_price": 165.1044641837635,
+          "ret": 0.03911777987090148,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.47700513997335825
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 37.92553038996726,
+          "exit_price": 48.05106629199633,
+          "ret": 0.2669846880956914,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.4522011438365887
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 179.23731694884933,
+          "exit_price": 179.18577223645826,
+          "ret": -0.0002875780181744725,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.34284368294746415
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 58.01994220057805,
+          "exit_price": 54.44651438399465,
+          "ret": -0.061589647990855756,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.3172237263927846
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 287.0207174534958,
+          "exit_price": 279.91691532566836,
+          "ret": -0.024750137170772124,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.28019643647646153
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 224.18420779445944,
+          "exit_price": 271.2266778503785,
+          "ret": 0.20983846506730486,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.16203675971934395
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 166.66479985072013,
+          "exit_price": 168.87164986489918,
+          "ret": 0.013241248398916383,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.15664533687977344
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 245.21693600920017,
+          "exit_price": 244.54761357962977,
+          "ret": -0.002729511429607312,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.14655289656372839
+        },
+        {
+          "ticker": "DIS",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 159.07768160951227,
+          "exit_price": 186.58033950356895,
+          "ret": 0.1728882242674834,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.107158665003525
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 90.27198447426566,
+          "exit_price": 92.86805007218743,
+          "ret": 0.028758264405518208,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.09762828978089955
+        },
+        {
+          "ticker": "TXN",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 75.80935095608083,
+          "exit_price": 101.36487365071365,
+          "ret": 0.33710251271558933,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.08673086134528307
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 169.6701729897613,
+          "exit_price": 127.95829421272956,
+          "ret": -0.2458409633350751,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.0656228458003334
+        },
+        {
+          "ticker": "CAT",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 77.23530098928903,
+          "exit_price": 76.1654726909812,
+          "ret": -0.01385154566117619,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": 0.013505598517130846
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 4224.379590409378,
+          "exit_price": 4875.9655824994925,
+          "ret": 0.15424418619231384,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": -0.061552526174243116
+        },
+        {
+          "ticker": "KO",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 144.3654719127431,
+          "exit_price": 134.2797027129433,
+          "ret": -0.06986275226458438,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": -0.07927717365451858
+        },
+        {
+          "ticker": "V",
+          "entry_date": "2023-12-01",
+          "exit_date": "2024-06-01",
+          "entry_price": 462.9609181710695,
+          "exit_price": 418.6854561220627,
+          "ret": -0.0956354204236447,
+          "benchmark_ret": 0.04071222565180399,
+          "margin_of_safety": -0.16542486483505026
+        }
+      ]
+    },
+    {
+      "as_of": "2024-06-01",
+      "n_positions": 20,
+      "portfolio_return": 0.13783802747797255,
+      "benchmark_return": -0.10531572465451577,
+      "positions": [
+        {
+          "ticker": "CRM",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 23.05171429527469,
+          "exit_price": 29.23315523033453,
+          "ret": 0.26815536822469466,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.6874754657939302
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 113.35806984276485,
+          "exit_price": 132.4207870026179,
+          "ret": 0.16816374155183045,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.6521256574041742
+        },
+        {
+          "ticker": "MSFT",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 56.228747636609995,
+          "exit_price": 58.786892355763754,
+          "ret": 0.04549531737193058,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.6367233638514678
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 73.76810904430192,
+          "exit_price": 92.80246632975265,
+          "ret": 0.258029621906392,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.5825645840942009
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 176.24444639333484,
+          "exit_price": 169.40883128225065,
+          "ret": -0.03878485393990094,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.433246435920398
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 280.5482856611352,
+          "exit_price": 276.8673167929302,
+          "ret": -0.013120625062920999,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.42659290404827277
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 163.26493440921388,
+          "exit_price": 195.4867621006395,
+          "ret": 0.19735914394614307,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.42400211975267565
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 168.48198015177888,
+          "exit_price": 180.86095678640538,
+          "ret": 0.07347359416998045,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.3828494484434264
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 129.56614755667343,
+          "exit_price": 127.9012449072673,
+          "ret": -0.01284982752673025,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.35400934738467027
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 53.706452958866386,
+          "exit_price": 53.806119735884415,
+          "ret": 0.0018557691213449967,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.35125197476050096
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 242.87097667215212,
+          "exit_price": 215.4146774360437,
+          "ret": -0.11304891021693086,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.23830919196027822
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 47.9835980440356,
+          "exit_price": 54.23144150757926,
+          "ret": 0.13020789849502057,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.23643351042886074
+        },
+        {
+          "ticker": "CAT",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 76.52974076926301,
+          "exit_price": 124.17319111212882,
+          "ret": 0.6225481736114944,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.19431250982227988
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 92.86941136472583,
+          "exit_price": 101.22701138987411,
+          "ret": 0.08999303325317198,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.1844889454865718
+        },
+        {
+          "ticker": "KO",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 133.87299217461148,
+          "exit_price": 180.76294888509804,
+          "ret": 0.3502570305542112,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.14916389666433205
+        },
+        {
+          "ticker": "V",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 416.15698715489367,
+          "exit_price": 407.44210028083154,
+          "ret": -0.02094134459604413,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.12343553608246216
+        },
+        {
+          "ticker": "LMT",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 390.10073642507365,
+          "exit_price": 419.8824878734654,
+          "ret": 0.07634374577529646,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.08459136272649104
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 270.5922296364979,
+          "exit_price": 256.02360044538216,
+          "ret": -0.05383979137422612,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.05940421777521787
+        },
+        {
+          "ticker": "HD",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 265.2726993609231,
+          "exit_price": 296.269992517717,
+          "ret": 0.11685067189903231,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": 0.004867605004627351
+        },
+        {
+          "ticker": "TXN",
+          "entry_date": "2024-06-01",
+          "exit_date": "2024-12-01",
+          "entry_price": 102.7215196403866,
+          "exit_price": 165.44459358712885,
+          "ret": 0.6106127923956615,
+          "benchmark_ret": -0.10531572465451577,
+          "margin_of_safety": -0.030145429599915063
+        }
+      ]
+    },
+    {
+      "as_of": "2024-12-01",
+      "n_positions": 20,
+      "portfolio_return": 0.051604947143507954,
+      "benchmark_return": -0.01734538569348787,
+      "positions": [
+        {
+          "ticker": "MSFT",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 58.56989057560162,
+          "exit_price": 55.74662516001664,
+          "ret": -0.04820335820741761,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.6219059001708249
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 28.787128873544763,
+          "exit_price": 33.35124988003766,
+          "ret": 0.15854728085395497,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.5983997693647413
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 130.57387077092145,
+          "exit_price": 140.92888202665517,
+          "ret": 0.07930385455065925,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.5942918002059634
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 91.51574303711796,
+          "exit_price": 92.80628334582762,
+          "ret": 0.014101839376272407,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.4770315586264875
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 167.6692780412541,
+          "exit_price": 150.526714583878,
+          "ret": -0.10224033679657318,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.47692903604934256
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 281.1466280689205,
+          "exit_price": 254.548569468086,
+          "ret": -0.09460564682395645,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.44583079894970223
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 52.45011144272282,
+          "exit_price": 66.05973463676766,
+          "ret": 0.2594774886018494,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.37197384802630684
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 125.26672664333492,
+          "exit_price": 139.229300858418,
+          "ret": 0.111462753032878,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.3631792805211931
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 216.82171445919488,
+          "exit_price": 201.7551648763027,
+          "ret": -0.06948819503836023,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.3495541768525511
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 180.71962050666124,
+          "exit_price": 165.47375160666596,
+          "ret": -0.08436200152065576,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.34617868791333306
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 191.60044382037722,
+          "exit_price": 283.7456043529054,
+          "ret": 0.4809235234283329,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.31834711812802696
+        },
+        {
+          "ticker": "V",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 416.29567919189225,
+          "exit_price": 481.8072741369674,
+          "ret": 0.15736794355455586,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.16635498175701158
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 55.33716047626694,
+          "exit_price": 60.250009477574515,
+          "ret": 0.08878028722515685,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.14783444588131256
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 253.1891520053083,
+          "exit_price": 272.1209973560723,
+          "ret": 0.07477352485610078,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.13197588300100804
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 101.18097263944026,
+          "exit_price": 106.7047687354625,
+          "ret": 0.05459322985267545,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.12782469995729528
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 4541.531040988715,
+          "exit_price": 4227.051339246234,
+          "ret": -0.06924530492122694,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.05020425654679228
+        },
+        {
+          "ticker": "LMT",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 416.68448436854607,
+          "exit_price": 414.26684912789455,
+          "ret": -0.005802076466358663,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": 0.0015568900344099523
+        },
+        {
+          "ticker": "INTC",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 347.15269083241753,
+          "exit_price": 361.01236759023055,
+          "ret": 0.039923863832308726,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": -0.09099593986001464
+        },
+        {
+          "ticker": "HD",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 295.39627175306833,
+          "exit_price": 278.49325866005654,
+          "ret": -0.057221484186982474,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": -0.1048617720385494
+        },
+        {
+          "ticker": "KO",
+          "entry_date": "2024-12-01",
+          "exit_date": "2025-06-01",
+          "entry_price": 183.27751193584572,
+          "exit_price": 191.34387737696693,
+          "ret": 0.04401175766694587,
+          "benchmark_ret": -0.01734538569348787,
+          "margin_of_safety": -0.14571697068008627
+        }
+      ]
+    },
+    {
+      "as_of": "2025-06-01",
+      "n_positions": 20,
+      "portfolio_return": 0.03942887170157522,
+      "benchmark_return": 0.07670663624371454,
+      "positions": [
+        {
+          "ticker": "MSFT",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 56.675093105140306,
+          "exit_price": 56.65146745307942,
+          "ret": -0.00041686128361639874,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.6769291432632447
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 150.4422815366718,
+          "exit_price": 151.40436467724425,
+          "ret": 0.006395031574537358,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.6383983680257075
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 141.92968875981418,
+          "exit_price": 164.15909347971768,
+          "ret": 0.15662265530309183,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.5800089092039891
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 96.04132071948416,
+          "exit_price": 117.02643407198428,
+          "ret": 0.2185008826960333,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.5220856145286608
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 33.26911089775348,
+          "exit_price": 38.486600600525186,
+          "ret": 0.1568268451419308,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.5199874505381908
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 255.6468477623036,
+          "exit_price": 296.20677189737637,
+          "ret": 0.15865606984829617,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.49213960619865915
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 202.98101806207643,
+          "exit_price": 225.56131511421975,
+          "ret": 0.11124339244981885,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.47505156242293545
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 137.86456780895213,
+          "exit_price": 188.2875992092616,
+          "ret": 0.3657432232347324,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.457834247007065
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 166.5035370279843,
+          "exit_price": 172.4048162214777,
+          "ret": 0.03544236536249423,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.4310800163250642
+        },
+        {
+          "ticker": "CAT",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 88.69965371798328,
+          "exit_price": 82.10676025774468,
+          "ret": -0.07432828859964236,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.34178348246582346
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 4233.631739375811,
+          "exit_price": 4340.404210389193,
+          "ret": 0.025220065793706725,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.23778594203710746
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 66.02728563607656,
+          "exit_price": 58.178745682420406,
+          "ret": -0.11886812971405558,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.2339177544758826
+        },
+        {
+          "ticker": "LMT",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 414.1160408651103,
+          "exit_price": 406.38391269929514,
+          "ret": -0.018671404637362832,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.20925650891377456
+        },
+        {
+          "ticker": "IBM",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 164.18349908354352,
+          "exit_price": 147.51912001720848,
+          "ret": -0.10149850112437608,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.13224070088097262
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 61.354830109955095,
+          "exit_price": 67.60802898395671,
+          "ret": 0.10191860792043839,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.12975210463029807
+        },
+        {
+          "ticker": "V",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 478.03907981963687,
+          "exit_price": 471.0430991413531,
+          "ret": -0.014634746349447725,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.12462917659541206
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 284.1127401568553,
+          "exit_price": 281.3970915413728,
+          "ret": -0.009558348611833578,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": 0.07277628989071228
+        },
+        {
+          "ticker": "HON",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 105.28340112585484,
+          "exit_price": 116.16746529516578,
+          "ret": 0.1033787287732113,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": -0.00969098168116056
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 274.43464197063616,
+          "exit_price": 219.9059893884556,
+          "ret": -0.19869449494650537,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": -0.019704121959870813
+        },
+        {
+          "ticker": "AAPL",
+          "entry_date": "2025-06-01",
+          "exit_date": "2025-12-01",
+          "entry_price": 33.39033431294412,
+          "exit_price": 29.560474360033265,
+          "ret": -0.11469965879994704,
+          "benchmark_ret": 0.07670663624371454,
+          "margin_of_safety": -0.04261663087101786
+        }
+      ]
+    },
+    {
+      "as_of": "2025-12-01",
+      "n_positions": 20,
+      "portfolio_return": 0.03324551699546188,
+      "benchmark_return": 0.03844831265941817,
+      "positions": [
+        {
+          "ticker": "MSFT",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 56.65146745307942,
+          "exit_price": 63.1234933223121,
+          "ret": 0.11424286360442504,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.6787229947557467
+        },
+        {
+          "ticker": "GOOGL",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 151.40436467724425,
+          "exit_price": 146.22351862389039,
+          "ret": -0.03421860436056856,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.6464642850460078
+        },
+        {
+          "ticker": "MMM",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 164.15909347971768,
+          "exit_price": 193.3809565875759,
+          "ret": 0.1780094083637751,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.5073155567791445
+        },
+        {
+          "ticker": "CRM",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 38.486600600525186,
+          "exit_price": 39.17412584923704,
+          "ret": 0.017864015994763616,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.44699225138110077
+        },
+        {
+          "ticker": "PG",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 225.56131511421975,
+          "exit_price": 235.51541992888684,
+          "ret": 0.04413037230974881,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.42576713814256384
+        },
+        {
+          "ticker": "QCOM",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 296.20677189737637,
+          "exit_price": 277.54126423378324,
+          "ret": -0.06301512806081278,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.4225225006328106
+        },
+        {
+          "ticker": "ABBV",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 172.4048162214777,
+          "exit_price": 171.95664080434966,
+          "ret": -0.0025995527674370633,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.4183056293342311
+        },
+        {
+          "ticker": "CAT",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 82.10676025774468,
+          "exit_price": 78.20648875184588,
+          "ret": -0.047502440647460675,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.40867429306757563
+        },
+        {
+          "ticker": "DE",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 117.02643407198428,
+          "exit_price": 103.91975627097283,
+          "ret": -0.11199758332334886,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.40731758294061304
+        },
+        {
+          "ticker": "ORCL",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 58.178745682420406,
+          "exit_price": 53.51764686371025,
+          "ret": -0.08011686680482322,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.35746380747263795
+        },
+        {
+          "ticker": "AMZN",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 188.2875992092616,
+          "exit_price": 218.66088221706792,
+          "ret": 0.16131324173956707,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.258539755392294
+        },
+        {
+          "ticker": "LMT",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 406.38391269929514,
+          "exit_price": 437.1019249636857,
+          "ret": 0.0755886522681335,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.2401320847395163
+        },
+        {
+          "ticker": "META",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 4340.404210389193,
+          "exit_price": 4953.606054751641,
+          "ret": 0.1412775895145173,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.2368597338866425
+        },
+        {
+          "ticker": "IBM",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 147.51912001720848,
+          "exit_price": 123.4889398456592,
+          "ret": -0.16289536006414695,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.22449034218781816
+        },
+        {
+          "ticker": "PEP",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 219.9059893884556,
+          "exit_price": 247.0988998478013,
+          "ret": 0.12365697967102873,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.20426305225446706
+        },
+        {
+          "ticker": "V",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 471.0430991413531,
+          "exit_price": 494.1522758963308,
+          "ret": 0.049059580316753504,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.16676318066171725
+        },
+        {
+          "ticker": "AAPL",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 29.560474360033265,
+          "exit_price": 25.937494929412814,
+          "ret": -0.12256161340627325,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.09742063273184387
+        },
+        {
+          "ticker": "WMT",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 281.3970915413728,
+          "exit_price": 355.5947486042334,
+          "ret": 0.2636759913062272,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.09692821722583922
+        },
+        {
+          "ticker": "XOM",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 67.60802898395671,
+          "exit_price": 74.35224767580942,
+          "ret": 0.09975470063552816,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": 0.03822028267408184
+        },
+        {
+          "ticker": "DIS",
+          "entry_date": "2025-12-01",
+          "exit_date": "2026-06-01",
+          "entry_price": 173.37294193791695,
+          "exit_price": 177.05609294755865,
+          "ret": 0.02124409361964097,
+          "benchmark_ret": 0.03844831265941817,
+          "margin_of_safety": -0.0230292423471099
+        }
+      ]
+    }
+  ]
+}
